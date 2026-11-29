@@ -220,6 +220,7 @@ The language used to be locked to the platform. These projects run a Pine script
 - [PineGen AI](https://www.pinegen.ai/) - Generates, fixes and backtests compiler-validated Pine Script v6 strategies from plain English.
 - [Pineify](https://pineify.app/) - AI-assisted Pine Script v6 coding agent and visual no-code builder for indicators, strategies and screeners, with parameter optimization and backtest.
 - [Python TradingView TA](https://github.com/deathlyface/python-tradingview-ta) - Unofficial TradingView technical analysis wrapper. Reads the ratings off a symbol's page, which is the cheapest way to get a second opinion into a script.
+- [Stragenius Code Checker](https://stragenius.com/code-checker) - Free in-browser check of Pine Script (also MQL5, cTrader and Python) for known mistakes such as look-ahead in request.security, a missing stop-loss and v4 syntax.
 - [TradingView MCP server](https://github.com/daviddme/tradingview-indicator-search-mcp-server) - Model Context Protocol server that searches TradingView's indicators and strategies and returns their Pine source, so an agent can read the code before it writes any.
 - [TradingView strategy optimizer](https://github.com/Roboquant-AI/tradingview-optimizer) - Open-source browser extension that grid-searches and walk-forward tests a strategy's inputs, and draws the result as a heatmap.
 ## Style Guides & Best Practices
