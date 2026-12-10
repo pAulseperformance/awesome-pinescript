@@ -177,6 +177,7 @@ closed-source ones are accounts you point a webhook at.
 - [Pine Connector](https://www.pineconnector.com/) - Auto-execute your TradingView alerts on MetaTrader 4 and 5.
 - [ProfitView](https://wiki.profitview.app/home) - Google Chrome extension that receives TV alerts and relays orders to crypto exchanges.
 - [PSStrategyX](https://www.tradingview.com/script/ZUqQdIKU-pAulseperformance-PSStrategyX/) - Indicator that backtests and then connects itself to AutoView, so you never write alert syntax by hand.
+- [SignalPort AI](https://signalportai.com/) - Routes TradingView alerts through customer plans and risk controls to eligible MT4 or MT5 accounts.
 - [Tickerly †](https://tickerly.net/?partner=1898) - A fast and flexible service that enables you to automate any strategy on forex, stock, futures or cryptocurrency assets.
 - [TradeSanta](https://tradesanta.com/) - Automated trading software for TradingView.
 - [Tradelab.ai](https://tradelab.ai/) - Free TradingView bot builder. Build the strategy you want, no compromises, no code skills required, free to start.
