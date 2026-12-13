@@ -105,7 +105,7 @@
 - [Indices Sector Sigma Spikes](https://www.tradingview.com/script/B3aLMAHh-Indices-Sector-SigmaSpikes/) - Aims to provide a bird's-eye view across sector indices, to find which sector is having a significant or 'out-of-norm' move in either direction.
 - [Mean Reversion Channel](https://www.tradingview.com/script/Lr5QD0kK-Screener-Mean-Reversion-Channel/) - Scans through up to 40 symbols and lists the symbols that are currently within the overbought or oversold zone as defined by the Mean Reversion Channel indicator.
 - [120 Ticker Screener](https://www.tradingview.com/script/0h0gKNcy-120x-ticker-screener-composite-tickers/) - In specific circumstances it is possible to extract data far above the 40 `request.*()` call limit for one script.
-- [TradingView Screener](https://github.com/shner-elmo/TradingView-Screener) - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
+- [TradingView Screener](https://github.com/jmargieh/tradingview-screener) - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
 
 ### Math
 
