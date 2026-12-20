@@ -90,6 +90,7 @@
 
 ### Collections
 
+- [FibAlgo Free TradingView Indicators](https://github.com/FibAlgo/free-tradingview-indicators) - Open-source (MPL-2.0) Pine Script v6 indicators and a library: Wyckoff tests, closed-bar Fibonacci zones, measured moves and a risk/reward guardrail.
 - [Pine Coders Publications](https://www.tradingview.com/u/PineCoders/#published-scripts) - A plethora of useful techniques developed by the Pine Coders account.
 - [Pine Script Indicators Collection](https://github.com/everget/tradingview-pinescript-indicators) - A collection of various technical indicators.
 - [Pine Script To ThinkScript Repo](https://github.com/bingit2/TradingView-to-ThinkorSwim) - Repository of Pine Script indicators converted to TOS ThinkScript.
