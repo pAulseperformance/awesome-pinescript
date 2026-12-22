@@ -124,6 +124,7 @@
 
 ## Strategies
 
+- [Pine Strategies Backtested](https://github.com/xozxro/pine-strategies-backtested) - Ten Pine v6 strategies with measured 10-year SPY results, plus five open-source indicators that score their own signals.
 - [Portfolio Backtesting Engine](https://www.tradingview.com/script/fhTLDun5-Portfolio-Backtester-Engine/) - Portfolio backtesting.
 - [Stepped Trailing Stop Loss](https://www.tradingview.com/script/jjhUHcje-Stepped-trailing-strategy-example/) - Educational example of a trailing stop that steps up as price moves.
 - [Stop Loss and Take Profit](https://www.tradingview.com/script/IHVPG6TS-Stop-loss-and-Take-Profit-in-example/) - Educational example of the two exits wired into a strategy.
