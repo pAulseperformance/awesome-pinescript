@@ -80,6 +80,7 @@
 
 ### Interesting
 
+- [Butterworth TRIX](https://github.com/chaboss-work/butterworth-trix) - TRIX with a 3-pole Butterworth filter instead of three EMAs, measured against the classic version, with no repainting.
 - [Cycles Analysis](https://www.tradingview.com/script/fqnXJggs-Cycles-Analysis/) - Gives a visual representation of bull/bear markets and gives a prediction based on the previous data.
 - [Developing Market Profile](https://www.tradingview.com/script/XMKe97Vn-Developing-Market-Profile-TPO-Honestcowboy/) - Changes bar by bar, and displays price in relation to time for a user specified number of past bars.
 - [Flag Finder](https://www.tradingview.com/script/DU228Vjm-Flag-Finder/) - A technical analysis tool to identify bull and bear flags.
