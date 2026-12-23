@@ -84,6 +84,7 @@
 - [Developing Market Profile](https://www.tradingview.com/script/XMKe97Vn-Developing-Market-Profile-TPO-Honestcowboy/) - Changes bar by bar, and displays price in relation to time for a user specified number of past bars.
 - [Flag Finder](https://www.tradingview.com/script/DU228Vjm-Flag-Finder/) - A technical analysis tool to identify bull and bear flags.
 - [Fundamentals Graphing](https://www.tradingview.com/script/7qjXp2op-Fundamentals-Graphing-Kioseff-Trading/) - Really cool way of graphing with Pine Script!
+- [GigaBTC Bitcoin Quantile Forecast](https://github.com/gigabtc-research/gigabtc-model/blob/main/indicators/pinescript/gigabtc_v102_indicator.pine) - Open-source (MIT) Pine Script v6 indicator that plots the GigaBTC v1.02 walk-forward Bitcoin forecast with its non-parametric 80% corridor as a forward fan, plus a HUD and alerts.
 - [ICT Killzones Pivots TFO](https://www.tradingview.com/script/nW5oGfdO-ICT-Killzones-Pivots-TFO/) - Identifies ICT killzones while storing their highs and lows for future reference, until traded through.
 - [Trend Correlation Heatmap](https://www.tradingview.com/script/96Cld5iS-Trend-Correlation-Heatmap/) - Displays the correlation of different assets over several timeframes on the chart.
 - [TTP VIX Spy](https://www.tradingview.com/script/Rv3pibXO-TTP-VIX-Spy/) - Uses data from VIX to better time entries in the market.
