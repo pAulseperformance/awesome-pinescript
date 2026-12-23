@@ -147,6 +147,7 @@ closed-source ones are accounts you point a webhook at.
 
 #### Python
 
+- [anybroker](https://github.com/QuantQJ/anybroker) - Python library whose `anyhook` command receives TradingView alerts and routes them as orders to Tradovate, Interactive Brokers, Alpaca or CCXT exchanges.
 - [Misc Collection](https://github.com/Roibal/Cryptocurrency-Trading-Bots-Python-Beginner-Advance) - Various Python crypto bots, with a TradingView alert bot.
 - [OctoBot](https://octobot.online/) - Open-source cryptocurrency trading robot that can receive alerts and turn them into orders on your favorite crypto exchanges.
 - [Python Bybit Pine Bot](https://github.com/Mtemi/Bybit-Auto-Trading-Bot-Ordes-placed-via-TradingView-Webhook) - Places orders (buy, sell, close, manage positions, TP, SL, TS and so on) on Bybit from TradingView webhook JSON alerts.
