@@ -117,6 +117,7 @@
 - [Filter Response](https://www.tradingview.com/script/oTEP9DJF-Filter-Information-Box-PineCoders-FAQ/) - Analyze the characteristics of your filters, with DSP.
 - [Signal Generator](https://www.tradingview.com/script/p3Bqr6fq-pp-Signal-Generator/) - Debug and test indicators and strategies that accept external inputs.
 - [Interactive Motive Wave Checklist](https://www.tradingview.com/script/ypAxpurY-Interactive-Motive-Wave-Checklist/) - An interactive tool that can be used for learning a bit about Elliott Waves.
+- [QuantGuard Regime & Chop Shield](https://github.com/Seve11en/quantguard-tradingview-free-pine) - Open-source Pine Script v6 market regime and chop filter combining ADX, Choppiness Index, and EMA trend cloud.
 - [Textmate Language for Pine Script v5](https://www.tradingview.com/script/O6LCkLTf-Textmate-Language-for-Pine-Script-v5-2023-05/) - Syntax highlighter for TextMate and VSCode.
 
 
