@@ -157,6 +157,7 @@ closed-source ones are accounts you point a webhook at.
 
 - [Fundingrate Backend](https://github.com/tacyarg/tradingview-webhooks) - Backend service converting TradingView alerts into action.
 - [Instabot Trader](https://github.com/ottodevs/instabot-trader) - Server-side bot that powers Alertatron: converts text messages sent over HTTP or via a Telegram bot into a set of trading orders on a variety of exchanges (Bitfinex, Deribit and Coinbase Pro).
+- [TradingView Hyperliquid Webhook](https://github.com/pjrpjr/tradingview-hyperliquid-webhook) - Self-hosted MIT Cloudflare Worker that executes TradingView webhook JSON alerts on Hyperliquid Core and HIP-3 perpetuals using limited non-withdrawable API Agent Keys, official IP allowlisting, five risk guards including holiday oracle-freeze blocking, and four Pine Script v6 templates.
 
 #### Google Chrome
 
