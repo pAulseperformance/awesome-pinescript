@@ -152,6 +152,7 @@ closed-source ones are accounts you point a webhook at.
 - [Python Bybit Pine Bot](https://github.com/Mtemi/Bybit-Auto-Trading-Bot-Ordes-placed-via-TradingView-Webhook) - Places orders (buy, sell, close, manage positions, TP, SL, TS and so on) on Bybit from TradingView webhook JSON alerts.
 - [Python Pine Bot Client](https://github.com/kzh-dev/pine-bot-client) - Client implementation of a trading bot that uses Pine Script and Python.
 - [TradingView Webhook Receiver](https://github.com/tradevectorsrobots/tradingview-webhook-receiver) - Self-hosted, dependency-free receiver that turns TradingView alerts into broker order requests, with a secret check, duplicate protection, size and price limits, a market-hours check, a kill switch and an audit log. Ships with a paper adapter only.
+- [TradingView Webhook Trading Bot](https://github.com/Nyria-LLC/tradingview-webhook-trading-bot) - Self-hosted FastAPI bot that turns TradingView alerts into stock and ETF orders at Alpaca, Tradier, tastytrade and Charles Schwab. Dry run by default, paper or sandbox first at Alpaca, Tradier and tastytrade, and live orders need a per-broker flag. MIT.
 
 #### JavaScript
 
