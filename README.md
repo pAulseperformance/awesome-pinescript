@@ -86,6 +86,7 @@
 - [Fundamentals Graphing](https://www.tradingview.com/script/7qjXp2op-Fundamentals-Graphing-Kioseff-Trading/) - Really cool way of graphing with Pine Script!
 - [ICT Killzones Pivots TFO](https://www.tradingview.com/script/nW5oGfdO-ICT-Killzones-Pivots-TFO/) - Identifies ICT killzones while storing their highs and lows for future reference, until traded through.
 - [Trend Correlation Heatmap](https://www.tradingview.com/script/96Cld5iS-Trend-Correlation-Heatmap/) - Displays the correlation of different assets over several timeframes on the chart.
+- [Tridrift Regime Pulse](https://www.tradingview.com/script/U5vazNfZ-Tridrift-Regime-Pulse-ADX-ATR-and-Volatility-Regime/) - Multi-timeframe dashboard that labels trend strength and volatility regime using ADX, Bollinger Band compression and true range; open-source (MPL 2.0).
 - [TTP VIX Spy](https://www.tradingview.com/script/Rv3pibXO-TTP-VIX-Spy/) - Uses data from VIX to better time entries in the market.
 
 ### Collections
