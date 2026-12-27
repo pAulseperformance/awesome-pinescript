@@ -115,6 +115,7 @@
 
 - [Script Stopwatch](https://www.tradingview.com/script/rRmrkRDr-Script-Stopwatch-PineCoders-FAQ/) - Measure the performance of your scripts.
 - [Filter Response](https://www.tradingview.com/script/oTEP9DJF-Filter-Information-Box-PineCoders-FAQ/) - Analyze the characteristics of your filters, with DSP.
+- [Futures Prop Risk & Session Diagnostics](https://github.com/AIPID72/futures-prop-risk-pinescript) - Open-source Pine Script v5 utility that auto-detects 15 CME/COMEX/NYMEX futures contract specs, plots NY RTH session levels, and computes contract sizing under a daily loss limit.
 - [Signal Generator](https://www.tradingview.com/script/p3Bqr6fq-pp-Signal-Generator/) - Debug and test indicators and strategies that accept external inputs.
 - [Interactive Motive Wave Checklist](https://www.tradingview.com/script/ypAxpurY-Interactive-Motive-Wave-Checklist/) - An interactive tool that can be used for learning a bit about Elliott Waves.
 - [Textmate Language for Pine Script v5](https://www.tradingview.com/script/O6LCkLTf-Textmate-Language-for-Pine-Script-v5-2023-05/) - Syntax highlighter for TextMate and VSCode.
