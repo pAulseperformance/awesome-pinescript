@@ -214,6 +214,7 @@ The language used to be locked to the platform. These projects run a Pine script
 
 ## Development Tools
 
+- [Alpha Charts](https://getalphacharts.com/pine-script-backtester) - Tests TradingView Pine Script strategies with costs included, on US stocks and futures, with an AI that writes and fixes the code.
 - [Charts](https://chartsgg.com/pine-script-editor) - Runs Pine Script and MQL4/MQL5 indicators in the browser on any market, and exports Pine Script to MQL5.
 - [Pine Script lookahead checker](https://github.com/Stochastly/stochastly-calculators/tree/main/pine-script-lookahead-checker) - Open-source static check that flags `request.security` calls using `lookahead_on` without a history offset, which leak higher-timeframe values into past bars.
 - [Pine Script Pro](https://github.com/revanthpobala/pinescript-vscode-extension) - Professional language support for Pine Script: static analysis, type-infection checking and intelligent tooltips for advanced TradingView developers.
