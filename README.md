@@ -178,6 +178,7 @@ closed-source ones are accounts you point a webhook at.
 - [ProfitView](https://wiki.profitview.app/home) - Google Chrome extension that receives TV alerts and relays orders to crypto exchanges.
 - [PSStrategyX](https://www.tradingview.com/script/ZUqQdIKU-pAulseperformance-PSStrategyX/) - Indicator that backtests and then connects itself to AutoView, so you never write alert syntax by hand.
 - [Tickerly †](https://tickerly.net/?partner=1898) - A fast and flexible service that enables you to automate any strategy on forex, stock, futures or cryptocurrency assets.
+- [TradeCopierAPI](https://tradecopierapi.com/tradingview-copier-api/) - REST API that turns TradingView alerts into orders on one or several MT4 and MT5 accounts. Test mode with sample accounts is free.
 - [TradeSanta](https://tradesanta.com/) - Automated trading software for TradingView.
 - [Tradelab.ai](https://tradelab.ai/) - Free TradingView bot builder. Build the strategy you want, no compromises, no code skills required, free to start.
 - [TradersPost †](https://traderspost.io/?via=1) - Stocks, options, futures, crypto and paper trading with TradingView webhooks.
