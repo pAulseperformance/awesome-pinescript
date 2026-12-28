@@ -208,6 +208,7 @@ The language used to be locked to the platform. These projects run a Pine script
 - [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
 - [OpenPineScript](https://github.com/be-thomas/OpenPineScript) - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
 - [DegenView](https://github.com/degenview/degenview) - An open-source TradingView alternative that renders Pine scripts on its own charts.
+- [Sidechair](https://sidechair.trading/?ref=dir-awesome-pinescript) - Runs Pine Script v5 and v6 in a browser tab on live charts, with backtests that include commission and slippage, plus an AI tutor. Free plan; writing and backtesting need no account.
 
 
 <a name="Development-Tools" />
