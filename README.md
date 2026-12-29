@@ -208,7 +208,7 @@ The language used to be locked to the platform. These projects run a Pine script
 - [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
 - [OpenPineScript](https://github.com/be-thomas/OpenPineScript) - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
 - [DegenView](https://github.com/degenview/degenview) - An open-source TradingView alternative that renders Pine scripts on its own charts.
-- [InvestMuse Pine Script](https://investmuse.io/pine-script/) - Paste an indicator or a strategy: the indicator is drawn on daily charts outside TradingView, and its conditions become a screen across stocks, crypto, FX and commodities.
+- [InvestMuse Pine Script](https://investmuse.io/pine-script/indicators/) - Paste a v4, v5 or v6 indicator and see it drawn on daily and intraday (1m to 4H) charts of stocks, crypto and FX by its own rule-based converter, with unsupported lines listed.
 
 
 <a name="Development-Tools" />
