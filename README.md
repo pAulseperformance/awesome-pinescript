@@ -118,7 +118,6 @@
 - [Signal Generator](https://www.tradingview.com/script/p3Bqr6fq-pp-Signal-Generator/) - Debug and test indicators and strategies that accept external inputs.
 - [Interactive Motive Wave Checklist](https://www.tradingview.com/script/ypAxpurY-Interactive-Motive-Wave-Checklist/) - An interactive tool that can be used for learning a bit about Elliott Waves.
 - [Textmate Language for Pine Script v5](https://www.tradingview.com/script/O6LCkLTf-Textmate-Language-for-Pine-Script-v5-2023-05/) - Syntax highlighter for TextMate and VSCode.
-- [InvestMuse Pine Script to Screener](https://investmuse.io/pine-script/) - Paste a Pine Script indicator or strategy; its conditions become screener rules run on 1,400+ stocks, crypto, FX and commodities. Free.
 
 
 <a name="Strategies" />
@@ -209,6 +208,7 @@ The language used to be locked to the platform. These projects run a Pine script
 - [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
 - [OpenPineScript](https://github.com/be-thomas/OpenPineScript) - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
 - [DegenView](https://github.com/degenview/degenview) - An open-source TradingView alternative that renders Pine scripts on its own charts.
+- [InvestMuse Pine Script](https://investmuse.io/pine-script/) - Paste an indicator or a strategy: the indicator is drawn on daily charts outside TradingView, and its conditions become a screen across stocks, crypto, FX and commodities.
 
 
 <a name="Development-Tools" />
