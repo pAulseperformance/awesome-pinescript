@@ -151,6 +151,7 @@ closed-source ones are accounts you point a webhook at.
 - [OctoBot](https://octobot.online/) - Open-source cryptocurrency trading robot that can receive alerts and turn them into orders on your favorite crypto exchanges.
 - [Python Bybit Pine Bot](https://github.com/Mtemi/Bybit-Auto-Trading-Bot-Ordes-placed-via-TradingView-Webhook) - Places orders (buy, sell, close, manage positions, TP, SL, TS and so on) on Bybit from TradingView webhook JSON alerts.
 - [Python Pine Bot Client](https://github.com/kzh-dev/pine-bot-client) - Client implementation of a trading bot that uses Pine Script and Python.
+- [TradingView Gold Forex Bot](https://github.com/vilitekss/tradingview-gold-forex-bot) - Turns a strategy's alert webhook into BTC, ETH, gold and forex perpetual orders on XStable. Standard library only, and prints orders instead of sending them until you opt in.
 - [TradingView Webhook Receiver](https://github.com/tradevectorsrobots/tradingview-webhook-receiver) - Self-hosted, dependency-free receiver that turns TradingView alerts into broker order requests, with a secret check, duplicate protection, size and price limits, a market-hours check, a kill switch and an audit log. Ships with a paper adapter only.
 
 #### JavaScript
