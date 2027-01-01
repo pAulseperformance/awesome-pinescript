@@ -90,6 +90,7 @@
 
 ### Collections
 
+- [FTS ICT Indicators](https://github.com/lchabrand/fts-ict-tradingview-indicators) - Three open-source Pine Script v6 indicators for ICT concepts: killzones, fair value gaps and market structure, breaker blocks and unicorns, and SMT divergence between two markets.
 - [Pine Coders Publications](https://www.tradingview.com/u/PineCoders/#published-scripts) - A plethora of useful techniques developed by the Pine Coders account.
 - [Pine Script Indicators Collection](https://github.com/everget/tradingview-pinescript-indicators) - A collection of various technical indicators.
 - [Pine Script To ThinkScript Repo](https://github.com/bingit2/TradingView-to-ThinkorSwim) - Repository of Pine Script indicators converted to TOS ThinkScript.
